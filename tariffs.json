@@ -1,0 +1,23 @@
+{
+  "versions": [
+    {
+      "id": "sochi-2026-12-27",
+      "checked": "2026-12-27",
+      "source": "https://papa-potolok.ru/ceny-na-natyazhnye-potolki",
+      "scope": "Сочи и Адлер, одна прямоугольная комната, белое матовое полотно MSD Classic и стандартный пластиковый профиль",
+      "published_rub": {
+        "fabric_m2": 250,
+        "fabric_install_m2": 450,
+        "profile_m": 30,
+        "profile_install_m": 120,
+        "corner": 150,
+        "minimum": 12000
+      },
+      "derived_rub": {
+        "one_customer_chandelier": 1000,
+        "basis": "12 100 − 11 100 до применения минимума в примере 3 × 4 м. Для других размеров используется как допущение. Отдельный тариф не подтверждён."
+      },
+      "change": "Первый снимок розничных условий. Дата проверки не определяет срок действия."
+    }
+  ]
+}

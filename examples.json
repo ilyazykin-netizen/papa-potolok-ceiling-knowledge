@@ -1,0 +1,6 @@
+[
+  {"room":{"length_cm":300,"width_cm":400,"install_chandelier":true}, "materials_rub":3420,"labor_rub":8680,"subtotal_rub":12100,"total_rub":12100},
+  {"room":{"length_cm":300,"width_cm":400,"install_chandelier":false},"materials_rub":3420,"labor_rub":7680,"subtotal_rub":11100,"total_rub":12000},
+  {"room":{"length_cm":400,"width_cm":400,"install_chandelier":false},"materials_rub":4480,"labor_rub":9720,"subtotal_rub":14200,"total_rub":14200},
+  {"room":{"length_cm":400,"width_cm":500,"install_chandelier":false},"materials_rub":5540,"labor_rub":11760,"subtotal_rub":17300,"total_rub":17300}
+]
